@@ -1,14 +1,14 @@
 Projectünk célja egy időjárás állomás működtetése, amely egy adatbázisba tölti fel a mérés adatait (hőmérséklet, páratartalom). Az adatbázist egy weblapon jeleníti meg, http://patrikkocsis98.000webhostapp.com/ címen érhető el.
 
-### Autómatizálás:
+## Autómatizálás:
 * Terminál megnyitása
 * `sudo pigpiod` megépelése
 
-Időjárás állomás részei:
+## Időjárás állomás részei:
 * Raspberry Pi 3 Model B+
 * DHT22-M (Hőmérséklet és páratartalom érzékelő szenzor)
 
-Beüzemeléséhez szükséges perifériák:
+## Beüzemeléséhez szükséges perifériák:
 * USB-s billentyűzet, egér
 * Pendrive (min. 4Gb)
 * HDMI csatlakozós monitor
